@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bal ve Arıcılık | Doğal Lezzetler</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Three.js CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+    <!-- Yükleme Ekranı -->
+    <div id="loading-screen">
+        <div class="loading-content">
+            <div class="bee-icon">🐝</div>
+            <p>Site yükleniyor...</p>
+        </div>
+    </div>
+    
+    <!-- 3D Sahne Konteyneri -->
+    <div id="scene-container"></div>
+    
+    <!-- Navigasyon Çubuğu -->
+    <nav>
+        <div class="nav-container">
+            <div class="logo">🐝 Bal & Arıcılık</div>
+            <ul class="nav-links">
+                <li><a href="#about">Hakkımızda</a></li>
+                <li><a href="#products">Ürünler</a></li>
+                <li><a href="#contact">İletişim</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Ana İçerik -->
+    <main>
+        <header>
+            <div class="header-content">
+                <div class="bee-animation">🐝</div>
+                <h1>Bal ve Arıcılık</h1>
+                <p>Doğanın Saf Lezzetleri</p>
+            </div>
+        </header>
+        
+        <section id="about">
+            <h2>Hakkımızda</h2>
+            <p>1990 yılından beri doğal bal üretimi yapıyoruz. Arıcı aile olarak, doğayla uyum içinde çalışarak en kaliteli balları üretmekteyiz.</p>
+            
+            <div class="about-content">
+                <div class="about-item">
+                    <h3> Misyonumuz</h3>
+                    <p>Doğal ve sağlıklı bal üretimini sürdürerek, müşterilerimize en kaliteli ürünleri sunmaktır.</p>
+                </div>
+                
+                <div class="about-item">
+                    <h3>Vizyonumuz</h3>
+                    <p>Türkiye'nin önde gelen bal üreticileri arasında yer almak ve sürdürülebilir arıcılık anlayışıyla geleceği şekillendirmektir.</p>
+                </div>
+                
+                <div class="about-item">
+                    <h3>Kalite Politikamız</h3>
+                    <p>Her üretim aşamasında titizlikle çalışan ekibimiz, doğal yöntemlerle üretim yaparak kalite standartlarını sürekli yükseltmeyi hedeflemektedir.</p>
+                </div>
+            </div>
+        </section>
+        
+        <section id="products">
+            <h2>Ürünlerimiz</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <h3>Çam Balı</h3>
+                    <p>Doğal çam balı, antioksidan açısından zengindir. Akdeniz bölgesinin eşsiz çam ormanlarından elde edilir.</p>
+                    <div class="product-price">150₺ / 1kg</div>
+                </div>
+                <div class="product-card">
+                    <h3>Çiçek Balı</h3>
+                    <p>Renkli çiçeklerden elde edilen hafif aromalı bal. Doğal ve saf lezzet.</p>
+                    <div class="product-price">120₺ / 1kg</div>
+                </div>
+                <div class="product-card">
+                    <h3>Ballı Börek</h3>
+                    <p>Geleneksel tarifle hazırlanmış ballı börek. Ev yapımı lezzet.</p>
+                    <div class="product-price">80₺ / 1 Adet</div>
+                </div>
+                <div class="product-card">
+                    <h3>Arı Poleni</h3>
+                    <p>Doğal arı poleni, vitamin ve mineral deposu. Sağlıklı yaşam için vazgeçilmez.</p>
+                    <div class="product-price">200₺ / 100gr</div>
+                </div>
+                <div class="product-card">
+                    <h3>Arı Sütü</h3>
+                    <p>Saf arı sütü, gençlik ve sağlık için doğanın özü.</p>
+                    <div class="product-price">250₺ / 10ml</div>
+                </div>
+                <div class="product-card">
+                    <h3>Propolis</h3>
+                    <p>Doğal antibiyotik özelliği olan propolis. Bağışıklık sistemini güçlendirir.</p>
+                    <div class="product-price">180₺ / 50ml</div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contact">
+            <h2>İletişim</h2>
+            <p>Bizimle iletişime geçmek için:</p>
+            <p>Email: info@balvearicilik.com</p>
+            <p>Telefon: +90 123 456 7890</p>
+            
+            <div class="social-media">
+                <h3>Bizi Takip Edin</h3>
+                <div class="social-icons">
+                    <a href="#" class="social-icon">📘 Facebook</a>
+                    <a href="#" class="social-icon">📷 Instagram</a>
+                    <a href="#" class="social-icon">🐦 Twitter</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2023 Bal ve Arıcılık. Tüm hakları saklıdır.</p>
+    </footer>
+    
+    <!-- Tema Değiştirme Butonu -->
+    <button id="themeToggleBtn" title="Temayı Değiştir">🌙</button>
+    
+    <!-- Yukarı Çık Butonu -->
+    <button id="scrollToTopBtn" title="Yukarı Çık">↑</button>
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=GA_TRACKING_ID"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'GA_TRACKING_ID');
+    </script>
+    
+    <!-- Three.js Script -->
+    <script src="js/main.js"></script>
+</body>
+</html>
